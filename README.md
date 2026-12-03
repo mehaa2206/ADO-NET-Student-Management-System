@@ -93,3 +93,8 @@ The backend enforces roles using JWT claims and `[Authorize(Roles = "Teacher")]`
 - Backend tests: xUnit + Moq, 7 tests.
 - Frontend tests: Jasmine + Karma, success/failure and role tests.
 - Local hosting: IIS Express profile.
+## Git Workflow
+
+- main: Stable production branch.
+- develop: Integration branch.
+- feature/student-management: Student management feature development.
