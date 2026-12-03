@@ -1,0 +1,13 @@
+{
+  "name": "student-management-angularjs",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "test": "karma start karma.conf.js --single-run" },
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "jasmine-core": "^5.1.2",
+    "karma": "^6.4.4",
+    "karma-chrome-launcher": "^3.2.0",
+    "karma-jasmine": "^5.1.0"
+  }
+}

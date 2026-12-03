@@ -1,0 +1,18 @@
+# Visual Studio
+.vs/
+**/.vs/
+*.user
+*.suo
+
+# .NET
+bin/
+obj/
+TestResults/
+
+# Node
+node_modules/
+coverage/
+
+# Environment
+.env
+.env.*

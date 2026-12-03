@@ -1,0 +1,19 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# .NET build files
+bin/
+obj/
+TestResults/
+
+# Node.js
+node_modules/
+
+# Test coverage
+coverage/
+
+# Environment and secrets
+.env
+.env.*
