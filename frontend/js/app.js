@@ -1,7 +1,7 @@
 (function () {
 'use strict';
 angular.module('studentManagementApp', [])
-.constant('API_BASE_URL', 'https://localhost:7001/api')
+.constant('API_BASE_URL', 'https://localhost:44390/api')
 .factory('AuthStore', function ($window) {
   var tk='sms_token', uk='sms_user';
   return {
